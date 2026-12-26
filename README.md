@@ -69,3 +69,15 @@ Ouvrir http://localhost:8000 (application) ou http://localhost:8000/docs (Swagge
 | Classer par thème | TF-IDF + régression logistique | titre + description | `ia.categorie_predite`, `ia.confiance` |
 | Estimer l'urgence | règles à mots-clés pondérés (explicables) | texte + catégorie | `ia.urgence_estimee` |
 | Détecter les doublons | similarité cosinus TF-IDF + distance GPS ≤ 500 m | texte + position | `ia.doublon_de`, `ia.score_similarite` + relation `DOUBLON_DE` dans Neo4j |
+
+## Captures
+
+### Tableau de bord administrateur
+Indicateurs calculés en direct par agrégation MongoDB : volume, taux de résolution, délai moyen, satisfaction.
+
+![Tableau de bord](captures/capture1.png)
+
+### Carte des quartiers et statistiques
+Quartiers les plus touchés, répartition par catégorie, délais face à l'objectif et agents les plus actifs.
+
+![Carte des quartiers](captures/capture2.png)
