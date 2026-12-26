@@ -1,4 +1,4 @@
-# Réclamations citoyennes (Projet NoSQL n°20)
+# Réclamations citoyennes 
 
 MongoDB (base principale) + Neo4j (graphe des doublons) + IA (scikit-learn) + API FastAPI sécurisée (JWT, bcrypt, rôles) + frontend web.
 
