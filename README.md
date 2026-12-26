@@ -81,3 +81,8 @@ Indicateurs calculés en direct par agrégation MongoDB : volume, taux de résol
 Quartiers les plus touchés, répartition par catégorie, délais face à l'objectif et agents les plus actifs.
 
 ![Carte des quartiers](captures/capture2.png)
+
+### Doublons détectés par l'IA
+Signalements regroupés par l'IA : même catégorie, moins de 500 m, texte très proche. Le score de similarité est aussi stocké dans Neo4j (relation DOUBLON_DE).
+
+![Doublons détectés](captures/capture4.png)
