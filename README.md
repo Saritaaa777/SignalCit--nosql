@@ -3,7 +3,7 @@
 MongoDB (base principale) + Neo4j (graphe des doublons) + IA (scikit-learn) + API FastAPI sécurisée (JWT, bcrypt, rôles) + frontend web.
 
 ## Structure
-[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/saritaaa777/signalcit--nosql?utm_source=readme&utm_medium=badge)
+[![Architecture diagram of saritaaa777/signalcit--nosql](https://gitdiagram.com/saritaaa777/signalcit--nosql/diagram.png)](https://gitdiagram.com/saritaaa777/signalcit--nosql?utm_source=readme&utm_medium=picture)
 
 ```
 docker-compose.yml          MongoDB 7 + Neo4j 5
