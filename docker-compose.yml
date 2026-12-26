@@ -1,0 +1,25 @@
+services:
+  mongo:
+    image: mongo:7
+    container_name: reclamations-mongo
+    ports:
+      - "27018:27017"
+    volumes:
+      - mongo_data:/data/db
+      - ./mongo:/scripts:ro
+
+  neo4j:
+    image: neo4j:5
+    container_name: reclamations-neo4j
+    ports:
+      - "7474:7474"   # Neo4j Browser
+      - "7687:7687"   # Bolt
+    environment:
+      NEO4J_AUTH: neo4j/motdepasse123
+    volumes:
+      - neo4j_data:/data
+      - ./neo4j:/scripts:ro
+
+volumes:
+  mongo_data:
+  neo4j_data:
